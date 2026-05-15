@@ -10,7 +10,6 @@ import RecipeList from "./componet/RecipeList";
 import RecepiesDetail from "./componet/RecepiesDetail";
 
 const App = () => {
-  console.log("hello world")
   return (
     <div>
       <Navbar />
